@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "922406510332",
+    "firebase_url": "https://security-1364d-default-rtdb.firebaseio.com",
+    "project_id": "security-1364d",
+    "storage_bucket": "security-1364d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922406510332:android:0dd2111671d1af0ae5c179",
+        "android_client_info": {
+          "package_name": "com.example.womensafety"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "922406510332-tcgilhq6ije7sfh4mkeugsm13iem136h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.womensafety",
+            "certificate_hash": "adbbf9f4c759357e215e829fbc3fd560e77421c4"
+          }
+        },
+        {
+          "client_id": "922406510332-68k1qaogcb5124t83b63ufnotu2h1kkq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJzbBsMQDLgzBEomacWuEgbijOwHx_7yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "922406510332-68k1qaogcb5124t83b63ufnotu2h1kkq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

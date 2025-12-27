@@ -1,0 +1,189 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_button"
+    android:padding="15sp">
+
+
+    <TextView
+        android:id="@+id/app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="sans-serif-medium"
+        android:text="Sign Up"
+        android:textColor="#BB000000"
+        android:textSize="28sp" />
+
+    <TextView
+        android:id="@+id/app_name1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="sans-serif-medium"
+        android:text="Create Your Secure Stride Account"
+        android:textColor="#BB000000"
+        android:textSize="18sp" />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50sp"
+        android:id="@+id/nameInput"
+        android:background="@color/white"
+        android:hint="Full Name"
+        android:padding="8dp"
+        android:textColorHint="#101010"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/white"
+        android:layout_marginTop="20sp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:id="@+id/emailInput"
+        android:background="@color/white"
+        android:drawablePadding="8sp"
+        android:hint="Email"
+        android:padding="8sp"
+        android:textColorHint="#101010"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/white"
+        android:layout_marginTop="20sp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50sp"
+        android:textColorHint="#101010"
+        android:id="@+id/passwordInput"
+        android:background="@color/white"
+        android:drawablePadding="8sp"
+        android:hint="Password"
+        android:padding="8sp"
+        android:inputType="textPassword"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/cardview_dark_background"
+        android:layout_marginTop="20sp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50sp"
+        android:textColorHint="#101010"
+        android:id="@+id/addressInput"
+        android:background="@color/white"
+        android:drawablePadding="8sp"
+        android:hint="Address"
+        android:padding="8sp"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/cardview_dark_background"
+        android:layout_marginTop="20sp"/>
+
+    <Spinner
+        android:id="@+id/stateSpinner"
+        android:layout_width="match_parent"
+        android:textColorHint="#101010"
+        android:layout_height="50sp"
+        android:drawablePadding="8sp"
+        android:hint="Select State"
+        android:layout_marginTop="20sp"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/cardview_dark_background"
+        android:background="@color/white"
+        android:padding="8dp" />
+
+    <Spinner
+        android:id="@+id/citySpinner"
+        android:layout_width="match_parent"
+        android:textColorHint="#101010"
+        android:layout_height="50sp"
+        android:drawablePadding="8sp"
+        android:layout_marginTop="20sp"
+        android:hint="Select City"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/cardview_dark_background"
+        android:background="@color/white"
+        android:padding="8dp" />
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50sp"
+        android:id="@+id/parentMobile1Input"
+        android:textColorHint="#101010"
+        android:background="@color/white"
+        android:drawablePadding="8sp"
+        android:hint="self phonenumber"
+        android:padding="8sp"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/cardview_dark_background"
+        android:layout_marginTop="20sp"/>
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50sp"
+        android:id="@+id/parentMobile2Input"
+        android:textColorHint="#101010"
+        android:background="@color/white"
+        android:drawablePadding="8sp"
+        android:hint="parent phonenumber"
+        android:padding="8sp"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/cardview_dark_background"
+        android:layout_marginTop="20sp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50sp"
+        android:id="@+id/parentMobile3Input"
+        android:background="@color/white"
+        android:drawablePadding="8sp"
+        android:hint="relative phonenumber"
+        android:padding="8sp"
+        android:textColorHint="#101010"
+        android:textColor="@color/black"
+        android:textColorHighlight="@color/cardview_dark_background"
+        android:layout_marginTop="20sp"/>
+
+    <Button
+        android:id="@+id/setUpdrive"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20sp"
+        android:backgroundTint="@color/white"
+        android:padding="10sp"
+        android:textAlignment="textStart"
+        android:drawableLeft="@drawable/baseline_add_to_drive_24"
+        android:text="Connect With google drive"
+        android:textColor="#101010" />
+
+<!--    <Button-->
+<!--        android:id="@+id/registerButton"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="20sp"-->
+<!--         style="@style/CustomButton"-->
+<!--        android:padding="10sp"-->
+<!--        android:text="Register"-->
+<!--        android:textSize="15sp"-->
+<!--        android:textColor="#FFFFFF" />-->
+    <TextView
+        android:id="@+id/registerButton"
+        android:layout_width="365sp"
+        android:layout_height="50sp"
+        android:text="Login"
+        android:background="@drawable/gradient_button"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="15sp"
+        android:gravity="center"
+        android:textSize="30sp"/>
+
+
+</LinearLayout>
+</ScrollView>

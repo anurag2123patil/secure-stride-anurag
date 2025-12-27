@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@drawable/gradient_background"
+    android:padding="10sp">
+
+    <FrameLayout
+        android:layout_width="100sp"
+        android:layout_height="100sp"
+        android:background="@drawable/circular_image"
+        android:gravity="center"
+        android:layout_marginTop="150sp"
+        android:layout_gravity="center">
+
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="90sp"
+            android:layout_height="90sp"
+            android:layout_gravity="center"
+            android:src="@drawable/logo" />
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Secure Stride!"
+        android:layout_marginTop="30sp"
+        android:textSize="30sp"
+        android:textColor="@color/white"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Empowering Safety, Anytime, Anywhere"
+        android:layout_marginTop="0sp"
+        android:textSize="15sp"
+        android:textColor="@color/black" />
+
+    <EditText
+        android:id="@+id/emailInput"
+        android:layout_width="365sp"
+        android:layout_height="50sp"
+        android:layout_marginTop="50sp"
+        android:paddingLeft="15sp"
+        android:paddingRight="10sp"
+        android:hint="Email Address"
+        android:textColorHint="@color/black"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:drawableEnd="@drawable/baseline_email_24"/>
+
+    <EditText
+        android:id="@+id/passwordInput"
+        android:layout_width="365sp"
+        android:layout_height="50sp"
+        android:layout_marginTop="30sp"
+        android:paddingLeft="15sp"
+        android:paddingRight="10sp"
+        android:hint="Password"
+        android:textColorHint="@color/black"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:drawableEnd="@drawable/baseline_lock_24"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left"
+        android:paddingLeft="10sp"
+        android:layout_marginLeft="20sp"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/rememberMe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remember Me"
+
+            android:textColor="@android:color/white" />
+
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/loginButton"
+        android:layout_width="365sp"
+        android:layout_height="50sp"
+        android:text="Login"
+        android:background="@drawable/gradient_button"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="15sp"
+        android:gravity="center"
+        android:textSize="30sp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20sp">
+
+        <TextView
+            android:id="@+id/forgetpassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forgot Password?"
+            android:textColor="@color/white"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="  |  "
+            android:textColor="@color/white"/>
+        <TextView
+            android:id="@+id/registerText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="New User? [Sign Up Here]"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+
+</LinearLayout>
